@@ -161,6 +161,7 @@ p {
 	justify-content: center;
 
 	text-decoration: none;
+	transition: transform 0.3s ease;
 }
 
 .buttonDrakGreyColor {
@@ -185,4 +186,7 @@ p {
 .buttonHighlight:hover {
 	font-weight: 800;
 	border-width: 3px;
+}
+.button:hover {
+	transform: translateY(-10px);
 }
